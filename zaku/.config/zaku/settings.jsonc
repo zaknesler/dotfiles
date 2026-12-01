@@ -3,7 +3,7 @@
   "ui": {
     "density": "comfortable",
     "font_size": 14,
-    "font_family": "0xProto Nerd Font",
+    "font_family": "Inter",
     "font_fallbacks": null,
     "font_features": { "calt": false, "ss01": false },
     "font_weight": 400
