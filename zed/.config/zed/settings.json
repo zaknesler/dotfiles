@@ -252,9 +252,11 @@
   "ssh_connections": [
     {
       "host": "allay",
-      "username": "zak",
-      "args": [],
-      "projects": [{ "paths": ["/home/zak"] }, { "paths": ["/opt"] }],
+      "projects": [{ "paths": ["~"] }, { "paths": ["/opt"] }],
+    },
+    {
+      "host": "allay-id",
+      "projects": [{ "paths": ["~"] }],
     },
   ],
   "sticky_scroll": { "enabled": true },
