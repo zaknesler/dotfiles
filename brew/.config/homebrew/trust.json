@@ -12,6 +12,7 @@
     "rustfs/tap/rc"
   ],
   "trustedcasks": [
+    "0xerwin1/dbflux/dbflux",
     "azure/azure-cli/azure-cli-preview"
   ]
 }
