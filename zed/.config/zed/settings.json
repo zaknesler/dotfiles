@@ -4,11 +4,9 @@
     "flexible": true,
     "dock": "left",
     "commit_message_model": {
-      "effort": "low",
       "enable_thinking": false,
-      "model": "claude-haiku-4-5",
+      "model": "claude-haiku-5-5",
       "provider": "zed.dev",
-      "speed": "fast",
     },
     "default_model": {
       "effort": "medium",
