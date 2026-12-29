@@ -44,13 +44,13 @@ def latest-downloaded-date [channel_path: string] {
 }
 
 export def main [
+  --filter-group (-g): string  # Specific group name(s) to sync, comma-separated
+  --filter-channel (-l): string  # Specific channel name(s) to download, comma-separated
   --config (-f): string  # Path to config file
   --cookies-from-browser (-b): string  # Browser to extract cookies from
   --cookies (-c): string  # Path to cookies file
   --dry-run (-d)  # Show what would be downloaded without downloading
-  --filter-group (-g): string  # Specific group name(s) to sync, comma-separated
-  --filter-channel (-l): string  # Specific channel name(s) to download, comma-separated
-  --no-break-on-existing  # Don't stop when reaching existing videos
+  --no-break-on-existing (-n)  # Don't stop when reaching existing videos
 ] {
   # Default to sync.nuon in the same directory as this script
   let config_path = if ($config | is-empty) {

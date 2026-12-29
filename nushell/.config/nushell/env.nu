@@ -201,6 +201,7 @@ if $nu.os-info.name == "windows" {
 # Local binaries
 path-add ($env.PNPM_HOME | path join "bin")
 path-add ($env.HOME | path join ".local" "bin")
+path-add ($env.HOME | path join ".local" "scripts")
 path-add ($env.XDG_DATA_HOME | path join "npm" "bin")
 path-add ($env.XDG_DATA_HOME | path join "deno" "bin")
 path-add ($env.XDG_DATA_HOME | path join "cargo" "bin")

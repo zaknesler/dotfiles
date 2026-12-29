@@ -105,6 +105,8 @@ source functions.nu
 
 use branches.nu
 
+use scripts/sync.nu
+
 # Load local env file
 # source nu_scripts/modules/formats/from-env.nu
 # try {
