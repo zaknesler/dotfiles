@@ -15,7 +15,7 @@ $env.config = {
   buffer_editor: ""
   use_ansi_coloring: true
   bracketed_paste: true
-  edit_mode: vi
+  edit_mode: emacs
   render_right_prompt_on_last_line: false
   use_kitty_protocol: false
   highlight_resolved_externals: false
